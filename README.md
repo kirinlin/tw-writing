@@ -125,6 +125,29 @@ git -C .claude/skills/tw-writing pull --ff-only
 
 若 Clone 到其他 Agent 的 skills 目錄，將路徑改為實際安裝位置。
 
+## 疑難排解
+
+### Plugin 名稱衝突
+
+`claude plugin list` 顯示以下警告時，表示同一名稱的 Plugin 同時存在於已安裝清單與 skills 目錄：
+
+```text
+Skills-directory plugins (.claude/skills/*):
+
+  ❯ tw-writing@skills-dir: ✘ Not loaded — the name "tw-writing" is already taken
+    by an installed plugin (tw-writing@tw-writing), which takes precedence.
+```
+
+常見原因：先用手動 Clone 安裝到 `~/.claude/skills/tw-writing`，之後再透過 Plugin Marketplace 安裝。兩者的 `plugin.json` 都宣告 `"name": "tw-writing"`，Claude Code 偵測到名稱衝突後只載入已安裝的 Plugin，skills 目錄的副本被略過。
+
+移除 skills 目錄中多餘的副本即可解決：
+
+```bash
+rm -rf ~/.claude/skills/tw-writing
+```
+
+如果 `~/.claude/skills/tw-writing` 是 symlink，`rm` 只會移除 symlink，不影響原始檔案。
+
 ## 使用方式
 
 支援自動選用 Skill 的 Agent 可依任務載入本 Skill，也可以直接指定：

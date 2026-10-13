@@ -6,6 +6,7 @@
 
 ### Added
 
+- `README.md` 新增疑難排解段落，說明 Plugin 名稱衝突的原因與解法。
 - `README.md` 新增 Skill 更新指令，涵蓋 Claude Code Plugin Marketplace、`npx skills` 與手動 Clone 三種安裝方式。
 
 ## [0.10.07] - 2026-10-07
