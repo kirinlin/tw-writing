@@ -6,6 +6,7 @@
 
 ### Added
 
+- `SKILL.md` §14.2 新增固定格式例外：電子郵件紀錄的「收件者」「副本」「密件副本」依 RFC 5322 以半形逗號分隔位址，不改成頓號，並附 Before / After 範例。
 - `README.md` 新增疑難排解段落，說明 Plugin 名稱衝突的原因與解法。
 - `README.md` 新增 Skill 更新指令，涵蓋 Claude Code Plugin Marketplace、`npx skills` 與手動 Clone 三種安裝方式。
 

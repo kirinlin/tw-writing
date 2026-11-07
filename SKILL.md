@@ -497,6 +497,22 @@ After：記憶體上限為 128 MB。
 
 並列詞用「、」，並列子句用「，」。不要把每個英文逗號都機械改成頓號，見 §10.5。
 
+標準定義分隔符號的固定格式，保留該格式的分隔符號。例如電子郵件紀錄的「收件者」「副本」「密件副本」欄位是 RFC 5322 位址清單，位址之間以逗號分隔，慣例寫成半形逗號加一個空格，不改成頓號。
+
+Before：
+
+```markdown
+- **副本**：Jane Doe <jane.doe@mail.example.com>、Alice Doe <alice.doe@mail.example.com>
+```
+
+After：
+
+```markdown
+- **副本**：Jane Doe <jane.doe@mail.example.com>, Alice Doe <alice.doe@mail.example.com>
+```
+
+欄位名稱後的冒號屬於中文行文，維持全形「：」。顯示名稱本身含逗號時，依 RFC 5322 以雙引號包住顯示名稱，例如 `"Doe, Jane" <jane.doe@mail.example.com>`。
+
 ### 14.3 引號與書名號
 
 中文引號使用「」，內層使用『』；書籍與作品名稱可用《》。程式字串與引用內容的引號不改。
