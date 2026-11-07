@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## [0.11.07] - 2026-11-07
+
 ### Added
 
 - `SKILL.md` §14.2 新增固定格式例外：電子郵件紀錄的「收件者」「副本」「密件副本」依 RFC 5322 以半形逗號分隔位址，不改成頓號，並附 Before / After 範例。
@@ -104,6 +106,7 @@
 - Before / After 範例擴充至 12 則，新增台灣用語、修飾範圍歧義、AI 腔調、條件語序與中英文混排。
 - `README.md`、`CLAUDE.md`、MIT `LICENSE`。
 
+[0.11.07]: https://github.com/kirinlin/tw-writing/releases/tag/v0.11.07
 [0.10.07]: https://github.com/kirinlin/tw-writing/releases/tag/v0.10.07
 [0.3.2]: https://github.com/kirinlin/tw-writing/releases/tag/v0.3.2
 [0.3.1]: https://github.com/kirinlin/tw-writing/releases/tag/v0.3.1
