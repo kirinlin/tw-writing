@@ -1,26 +1,20 @@
 # STATUS
 
-Project: tw-writing
+專案：tw-writing
 
-Notebook: .agentflow/devlog.md — root.
+筆記本：.agentflow/devlog.md — 根目錄筆記本。
 
-Current commit: README 更新說明提交 7a248a0；本輪紀錄與審查證據由收尾指令提交並交付.
+工作目錄：C:/repos/tw-writing
 
-Tests/scenarios: 官方指令文件與 CLI help 核對、保存內容讀回、diff 檢查及獨立審查 PASS.
+分支：main
 
-Configuration: ag.json — schema v8; validated for codex this round.
+目前工作：無進行中的工作。
 
-Proven: README 新增 Skill 更新指令，CHANGELOG 已同步.
+已驗證：舊版 Agentflow 8 設定已遷移為 schema 13，設定檔位於 .agentflow/ag.json。
 
-Open: none.
+下一步：等待使用者下一項工作。
 
-Next: 等待使用者下一項工作.
-
-Artifacts: .agentflow/artifacts/A-011-update-instructions/review.md.
-
-Archived eras: none.
-
-Streams: none.
+封存紀錄：無。
 ---
 
 # → Ask / A-001
@@ -647,5 +641,29 @@ Cross-check implementation: e0c7678ff7e15a01e90b2f320c13b10da0e23008
 ---
 
 # → Ask / A-012 (Kirin Lin)
+
++ agf setup --fix
+
+# → Reply / A-012
+
+* _2026-11-07 20:27:22 +0800_
+
+1. 「agf setup --fix」
+
+   - 完成：舊版根目錄 ag.json（schema 8）已遷移到 .agentflow/ag.json（schema 13）。已移除 .claude/settings.json 與 .codex/hooks.json 內的舊版 Agentflow hook，以及 .git/hooks/pre-commit 守衛；原始檔案備份在 C:\\Users\\kirinlin\\.aglite-backups\\71b2b71a-66f7-4e1f-ad66-ca18a7fe2063。
+
+   - 設定對應：workspace-dir → ag-dir；target-doc → notebook-name: devlog.md；lang → use-lang: zh-tw；ask-names 開啟 → omit-asker: off；log-verbosity all → omit-run: off、omit-wip: off；external-workers 的 family/tiers 移入 model-family（codex → openai，claude → claude）；priority 3 對應為 3；cross-check 與 acceptance 同為 better，合併為 acceptance；新增 saving-mode: off。
+
+   - 退役並通知：away-gates（off，維持 gate-design、gate-tracker 為 off）、allowed-worker、review-policy（依你的決定不保留）、cli-provider、allow-ag、streams、auto-reply、notebook-ownership、large-work-minutes、git-timeout-ms、completion-cleanup 與 completion-cleanup-interval-days。功能（feature）現在須明確下達生命週期指令才會建立。
+
+   - 限制：已載入的 hook 可能需要重新啟動 Claude Code 與 Codex 才會停止執行；.codex/hooks.json.agentflow-backup 為舊備份檔，未動。本輪未修改 AGENTS.md，也未新增 backlog 與 sys-invariants 檔案。
+
+## Questions (batched — each with a suggested default)
+
+- None.
+
+---
+
+# → Ask / A-013 (Kirin Lin)
 
 +
