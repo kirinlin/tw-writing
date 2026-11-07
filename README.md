@@ -53,13 +53,6 @@ CLAUDE.md                         Claude Code 專用指引
 
 ## 安裝
 
-### Claude Code（Plugin Marketplace）
-
-```bash
-claude plugin marketplace add kirinlin/tw-writing
-claude plugin install tw-writing@tw-writing
-```
-
 ### 任何支援 Skill 的 Agent（Codex、opencode、Cursor 等）
 
 ```bash
