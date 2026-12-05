@@ -8,11 +8,11 @@
 
 分支：main
 
-目前工作：A-016 發佈 v0.12.05。
+目前工作：等待 A-017 的需求。
 
-已驗證：A-015 已修訂主檔、補充範例與用語對照表。
+已驗證：v0.12.05 已發佈，附註標籤指向 d7ee981。
 
-下一步：確認遠端 main、附註標籤與 GitHub Release。
+下一步：等待新需求。
 
 封存紀錄：無。
 ---
@@ -746,3 +746,13 @@ Cross-check implementation: e0c7678ff7e15a01e90b2f320c13b10da0e23008
 # → 提問 / A-016
 
 + tag 0.12.05 and release it. commit all and push
+
+# → 回覆 / A-016
+
+> tag 0.12.05 and release it. commit all and push
+
+已提交全部變更並推送至 main。附註標籤 v0.12.05 指向發佈提交 d7ee981。兩份 Plugin 版本資料與 CHANGELOG 已同步更新。[GitHub Release v0.12.05](https://github.com/kirinlin/tw-writing/releases/tag/v0.12.05)
+
+---
+
+# → 提問 / A-017
