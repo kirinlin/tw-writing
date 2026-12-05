@@ -8,11 +8,11 @@
 
 分支：main
 
-目前工作：無進行中的工作。
+目前工作：A-013 已完成專案設定遷移；等待 [Q-013-1](#q-013-1) 決定是否準備更新另一份 Claude Code plugin 安裝。
 
-已驗證：舊版 Agentflow 8 設定已遷移為 schema 13，設定檔位於 .agentflow/ag.json。
+已驗證：.agentflow/ag.json 已遷移為 schema 14，並新增 save-evidence: off；Agentflow 9.1.18 是目前 stable release。
 
-下一步：等待使用者下一項工作。
+下一步：等待 Q-013-1 的答覆或下一項工作。
 
 封存紀錄：無。
 ---
@@ -666,4 +666,42 @@ Cross-check implementation: e0c7678ff7e15a01e90b2f320c13b10da0e23008
 
 # → Ask / A-013 (Kirin Lin)
 
-+
++ ag: migrate to latest agentflow
+
+## [RUN-001] Event — 2026-12-05 11:50:34 +0800 (A-013)
+
+- `.agentflow/ag.json` 已從 schema 13 遷移為 schema 14，並新增 `switches.save-evidence: off` 與 release 查詢日期。
+
+- `AGENTS.md` 已新增 Agentflow 9 要求的啟用與共用規則指示。
+
+- 唯讀獨立審查通過核心遷移；另一份 Claude Code plugin 安裝仍是 9.1.14，需另行核准更新。
+
+# → 回覆 / A-013
+
+* _2026-12-05 11:50:34 +0800_
+
+1. 「ag: migrate to latest agentflow」
+
+   - 專案設定已遷移到 Agentflow schema 14。設定變更為 `schema-version: 13` → `14`、新增 `switches.save-evidence: off`，以及新增 `next_update_date: 2026-12-07`。遷移前的設定備份位於 `C:\Users\kirinlin\.agentflow-backups\9c7e55c0-1db9-4395-b499-947443509fc7\ag.json`。
+
+   - 根目錄 `AGENTS.md` 已新增 Agentflow 啟用與共用規則指示。官方 release 頁顯示 9.1.18 是目前最新版，與本次使用的 Agentflow 安裝相同。
+
+   - 已執行 JSON 解析、schema 範本比對、設定差異檢查、`git diff --check` 與唯讀外部審查。審查結果為 PASS；[review brief](artifacts/A-013/review-brief.md) 與 [review](artifacts/A-013/review.md) 已保存。
+
+   - 另一份 Claude Code plugin 安裝仍是 Agentflow 9.1.14。其 bundled schema 同樣是 14，不影響本次專案遷移；更新該安裝需要另行核准。
+
+供人工程式碼審查時，我將這些變更的風險評為 **低**。變更限於可由 Git 還原的設定值與 Agent 指示，未修改 writing skill 產品內容；Claude Code plugin 9.1.14 是否更新仍待決定。
+
+## 問題（批次處理——每題均附建議預設值）
+
+<a id="q-013-1"></a>
+
+- Q-013-1：是否要我準備把 Claude Code plugin 的 Agentflow 從 9.1.14 更新到 9.1.18？這一步只會檢查實際安裝來源、髒污狀態與安全替換方式，不會直接替換。
+
+  建議預設值：準備更新；完成實際安裝檢查後，再另外詢問替換核准。
+
+  - ans:
+
+---
+
+# → 提問 / A-014

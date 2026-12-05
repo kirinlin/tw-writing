@@ -2,6 +2,10 @@
 
 本檔案提供 AI Agent 在此 repository 工作時所需的共用指引。
 
+At session start, the owner-facing host must load and follow agentflow via supported skill discovery, honoring explicit owner opt-outs. If unavailable, report it; never assume paths or install it. Delegates follow assignments without activating agentflow.
+
+Read agentflow's `references/project-rules.md` from the resolved skill or exact host-supplied text, then `.agentflow/rules.md` if present; unavailable baseline defers shared-record writes and invariant/review acceptance. Report the gap and continue independent authorized work. Reading rules does not activate agentflow.
+
 ## 專案性質
 
 本 repo 是一個 Agent Skill，內容全為 Markdown 文件，沒有程式碼、建置流程或測試。`SKILL.md` 就是產品本身；`README.md`、`CHANGELOG.md` 是它的附屬說明。同一份 `SKILL.md` 可安裝到多種支援 Skill 的 Agent。
