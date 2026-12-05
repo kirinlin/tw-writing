@@ -4,6 +4,20 @@
 
 ## [Unreleased]
 
+## [0.12.05] - 2026-12-05
+
+### Changed
+
+- `SKILL.md` 新增導讀，將 §24 的 12 組補充範例移至 `references/examples.md`，保留根目錄入口、29 節編號與各節必要範例；同步更新 `README.md` 與維護指引。
+- §1.4、§25、§28 與 `README.md` 統一外部工具使用條件：工具可用且允許傳送待檢文字時使用，否則依檢查清單自行檢查。
+
+### Fixed
+
+- §2.2、§3.3、§3.4、§17 修正加入未確認資訊或擅自消除歧義的範例，§26 新增範例前提檢查。
+- §6.1 補上測試全部執行完畢且結果只有通過或不通過的前提，避免將未失敗誤寫為全數通過。
+- §14.2 區分原始郵件標頭與中文紀錄慣例，補上 Markdown 郵件連結與完整位址的顯示差異；同步對照表的固定格式例外。
+- §11 與用語對照表補上 image、video 的情境差異；對照表釐清資料遮罩與去識別化、吞吐量與累計傳輸量，以及「返回」「引用」「認證」「數據」「提示詞」的適用語意。
+
 ## [0.11.07] - 2026-11-07
 
 ### Added
@@ -106,6 +120,7 @@
 - Before / After 範例擴充至 12 則，新增台灣用語、修飾範圍歧義、AI 腔調、條件語序與中英文混排。
 - `README.md`、`CLAUDE.md`、MIT `LICENSE`。
 
+[0.12.05]: https://github.com/kirinlin/tw-writing/releases/tag/v0.12.05
 [0.11.07]: https://github.com/kirinlin/tw-writing/releases/tag/v0.11.07
 [0.10.07]: https://github.com/kirinlin/tw-writing/releases/tag/v0.10.07
 [0.3.2]: https://github.com/kirinlin/tw-writing/releases/tag/v0.3.2

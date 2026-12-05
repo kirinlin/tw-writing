@@ -8,11 +8,11 @@
 
 分支：main
 
-目前工作：A-013 已完成專案設定遷移；等待 [Q-013-1](#q-013-1) 決定是否準備更新另一份 Claude Code plugin 安裝。
+目前工作：A-016 發佈 v0.12.05。
 
-已驗證：.agentflow/ag.json 已遷移為 schema 14，並新增 save-evidence: off；Agentflow 9.1.18 是目前 stable release。
+已驗證：A-015 已修訂主檔、補充範例與用語對照表。
 
-下一步：等待 Q-013-1 的答覆或下一項工作。
+下一步：確認遠端 main、附註標籤與 GitHub Release。
 
 封存紀錄：無。
 ---
@@ -700,8 +700,49 @@ Cross-check implementation: e0c7678ff7e15a01e90b2f320c13b10da0e23008
 
   建議預設值：準備更新；完成實際安裝檢查後，再另外詢問替換核准。
 
-  - ans:
+  - ans: 已經更新完畢
 
 ---
 
 # → 提問 / A-014
+
++ review SKILL.md 內容，回報更新建議
+
+# → 回覆 / A-014
+
+* _2026-12-05 16:53:45 +0800_
+
+1. 「review SKILL.md 內容，回報更新建議」
+
+   [審查報告](artifacts/A-014/skill-review.md#1) 已整理五項建議，附問題位置、影響、修改方式與適用限制。優先處理範例的語意保真、測試結果的成立條件，以及郵件語法的適用範圍。
+
+   `SKILL.md` 未修改。後續可依報告順序選擇要套用的項目。
+
+2. Q-013-1 的使用者回覆「已經更新完畢」。
+
+   已依 [Q-013-1](#q-013-1) 的回覆結束待決事項；本輪未重新查核該安裝版本，也未執行安裝操作。
+
+## 問題（批次處理——每題均附建議預設值）
+
+- 無。
+
+---
+
+# → 提問 / A-015
+
++ godev: 依照 `.agentflow/artifacts/A-014/skill-review.md` 更新 SKILL.md 並依建議內改善主檔。結束後檢視對照表並修改。
++ 接手 .agentflow/devlog.md 的 A-015
+
+# → 回覆 / A-015
+
+> 依照 `.agentflow/artifacts/A-014/skill-review.md` 更新 SKILL.md 並依建議內改善主檔。結束後檢視對照表並修改。
+
+已完成[三項更新工作](artifacts/A-015/tracker.md)。[主檔](../SKILL.md) 補上具體化與測試結論所需的前提，區分郵件標頭與 Markdown 顯示方式，並統一外部工具的使用條件。§24 連到 [12 個完整範例](../references/examples.md)。[用語對照表](../references/taiwan-terms.md) 補上依語意選詞的條件，涵蓋視訊會議、容器映像與資料遮罩等情境。README、AGENTS 與未發佈變更紀錄已同步更新。
+
+獨立審查後，範例 8 已補上「項目」指專案的前提，並保留原句「該」的指涉。A-014 歷史報告的位置連結有誤，查閱時請依各項標示的章節編號定位。此次保留工作目錄中的修改，未建立 commit 或發佈版本。
+
+---
+
+# → 提問 / A-016
+
++ tag 0.12.05 and release it. commit all and push

@@ -22,6 +22,7 @@ Read agentflow's `references/project-rules.md` from the resolved skill or exact 
 
 - `SKILL.md` — 台灣繁體中文寫作規範全文，共 29 節。開頭的 YAML frontmatter（`name`、`description`）決定 Agent 何時自動載入本 Skill；修改 `description` 會改變觸發行為。`name` 必須與安裝目錄名稱一致。
 - `references/taiwan-terms.md` — 台灣用語與中國用語完整對照表。此檔案刻意放在 `references/`，而非 `SKILL.md` 內。這是 progressive disclosure：Agent 僅在需要時載入長尾查表資料，避免每次都占用 context。高頻詞與同形異義詞保留在 `SKILL.md` §11，因為這些內容容易出錯，而且必須隨時可用。
+- `references/examples.md` — §24 連結的完整 Before／After 範例與成立前提。主檔保留核心規則及各節必要範例，補充範例依需要載入。
 - `README.md` — 面向 repo 讀者的摘要與安裝說明，內容衍生自 `SKILL.md`。
 - `CHANGELOG.md` — 遵循 [Keep a Changelog](https://keepachangelog.com/) 格式。
 - `CLAUDE.md` — Claude Code 專用指引，包括 Plugin Marketplace 的結構與版本規則。

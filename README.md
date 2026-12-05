@@ -39,15 +39,16 @@ Technical correctness > Semantic accuracy > Clarity > Consistency > Concision > 
 ## 檔案結構
 
 ```text
-SKILL.md                          完整寫作規範（29 節）
+SKILL.md                          核心寫作規範（29 節）
 references/taiwan-terms.md        台灣用語與中國用語完整對照表
+references/examples.md            Before／After 補充範例與成立前提
 AGENTS.md                         AI Agent 共用維護指引
 CLAUDE.md                         Claude Code 專用指引
 .claude-plugin/marketplace.json   Claude Code Plugin Marketplace 設定
 .claude-plugin/plugin.json        Claude Code Plugin 定義
 ```
 
-`references/taiwan-terms.md` 依需求載入：Agent 需要確認個別術語，或審查疑似中國用語時才讀取，避免固定占用 context。
+參考文件依需求載入：確認個別術語或審查疑似中國用語時，讀取 `references/taiwan-terms.md`；需要完整改寫示範時，讀取 `references/examples.md`。主檔保留核心規則、必要例外與各節範例。
 
 `.claude-plugin/` 只有 Claude Code 的 Plugin 安裝路徑會用到；`npx skills add` 與手動 Clone 皆直接讀取根目錄的 `SKILL.md`，不受影響。
 
@@ -159,7 +160,7 @@ rm -rf ~/.claude/skills/tw-writing
 
 Agent 套用規範後，應依 `SKILL.md` §26 檢查與任務相關的項目。改寫與翻譯以完成的文字為主；只要求審查時，指出問題與建議，不直接修改檔案。
 
-若環境提供 [`zhtw-mcp`](https://github.com/sysprog21/zhtw-mcp) 的文字檢查工具，Agent 會使用實際可呼叫的工具檢查標點、字形與用語，再依語意覆核建議。工具不存在或呼叫失敗時，改依檢查清單自行檢查，不影響本 Skill 的使用，見 `SKILL.md` §25「外部工具（若可用）」。
+若環境提供 [`zhtw-mcp`](https://github.com/sysprog21/zhtw-mcp) 的文字檢查工具，且任務與環境允許傳送待檢文字，Agent 會使用工具檢查標點、字形與用語，再依語意覆核建議。工具不可用、呼叫失敗或不允許傳送文字時，改依檢查清單自行檢查，不宣稱通過工具檢查，見 `SKILL.md` §25「外部工具（若可用）」。
 
 ## 修改流程
 
