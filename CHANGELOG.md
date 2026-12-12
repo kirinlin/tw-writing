@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## [0.12.12] - 2026-12-12
+
 ### Fixed
 
 - `SKILL.md` 與[改寫範例](references/examples.md)補上判斷前提，避免改寫時把斷言改成推測、改變範圍端點、刪除重試指示或把可選步驟改成要求。
@@ -126,6 +128,7 @@
 - Before / After 範例擴充至 12 則，新增台灣用語、修飾範圍歧義、AI 腔調、條件語序與中英文混排。
 - `README.md`、`CLAUDE.md`、MIT `LICENSE`。
 
+[0.12.12]: https://github.com/kirinlin/tw-writing/releases/tag/v0.12.12
 [0.12.05]: https://github.com/kirinlin/tw-writing/releases/tag/v0.12.05
 [0.11.07]: https://github.com/kirinlin/tw-writing/releases/tag/v0.11.07
 [0.10.07]: https://github.com/kirinlin/tw-writing/releases/tag/v0.10.07
