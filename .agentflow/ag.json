@@ -1,6 +1,6 @@
 {
-  "schema-version": 14,
-  "next_update_date": "2026-12-07",
+  "schema-version": 15,
+  "next_update_date": "2026-12-14",
   "switches": {
     "ag-dir": ".agentflow",
     "inline-reply": "off",
