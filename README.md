@@ -25,7 +25,7 @@ Technical correctness > Semantic accuracy > Clarity > Consistency > Concision > 
 | 簡潔 | 刪除贅字與名詞化，保留有語意功能的限定詞 |
 | 精確 | 有依據才量化，保留範圍、不確定性與規範強度，區分要求、能力、建議與許可 |
 | 中文語法 | 的／地／得、條件與結論、連接詞與頓號、量詞、避免英文直譯腔 |
-| 台灣用語 | 中國用語對照、依語意選詞，辨別文件／檔案、質量／品質、項目／專案 |
+| 台灣用語 | 依完整詞語與語意選詞，辨別文件／檔案、質量／品質、項目／專案、使用者／用戶端 |
 | 中英文混排 | 術語保留原文、行內程式碼、中英文之間空格細則、縮寫 |
 | 數字與日期 | 單位空格、千分位、範圍、`YYYY-MM-DD`、時區、版本號 |
 | 標點 | 全形與半形、頓號、引號、括號、破折號、列表結尾標點 |
@@ -48,7 +48,7 @@ CLAUDE.md                         Claude Code 專用指引
 .claude-plugin/plugin.json        Claude Code Plugin 定義
 ```
 
-參考文件依需求載入：確認個別術語或審查疑似中國用語時，讀取 `references/taiwan-terms.md`；需要完整改寫示範時，讀取 `references/examples.md`。主檔保留核心規則、必要例外與各節範例。
+確認個別術語或審查疑似中國用語時，查閱[台灣用語對照表](references/taiwan-terms.md)。需要完整示範時，參考[改寫範例](references/examples.md)。主檔保留核心規則、必要例外與各節範例。
 
 `.claude-plugin/` 只有 Claude Code 的 Plugin 安裝路徑會用到；`npx skills add` 與手動 Clone 皆直接讀取根目錄的 `SKILL.md`，不受影響。
 
@@ -134,13 +134,13 @@ Skills-directory plugins (.claude/skills/*):
 
 常見原因：先用手動 Clone 安裝到 `~/.claude/skills/tw-writing`，之後再透過 Plugin Marketplace 安裝。兩者的 `plugin.json` 都宣告 `"name": "tw-writing"`，Claude Code 偵測到名稱衝突後只載入已安裝的 Plugin，skills 目錄的副本被略過。
 
-移除 skills 目錄中多餘的副本即可解決：
+若要保留 Marketplace 安裝的 Plugin，先確認哪個副本造成衝突，再將它移出 skills 目錄。
 
-```bash
-rm -rf ~/.claude/skills/tw-writing
-```
+1. 檢查個人目錄 `~/.claude/skills/tw-writing` 和專案目錄 `.claude/skills/tw-writing`，確認副本的位置與安裝方式。若不確定來源，先保留原狀。
+2. 在 skills 目錄外選一個尚未使用的備份路徑。若副本是符號連結，先記下連結目標，只移動連結本身。若是手動 Clone 的一般目錄，移動整個目錄，保留本機修改。
+3. 重新啟動 Claude Code，執行 `claude plugin list`，確認清單中有 `tw-writing@tw-writing`，且名稱衝突警告已消失。
 
-如果 `~/.claude/skills/tw-writing` 是 symlink，`rm` 只會移除 symlink，不影響原始檔案。
+若要還原，先確認原路徑未被占用，再將備份目錄或符號連結移回原處。若兩個來源仍同時啟用，警告可能再次出現。
 
 ## 使用方式
 
