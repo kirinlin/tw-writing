@@ -8,9 +8,9 @@
 
 分支：main
 
-目前工作：等待 A-019 的需求。
+目前工作：等待 A-020 的需求。
 
-已驗證：已完成 [A-018 文件審核與更新](artifacts/A-018/tracker.md)。
+已驗證：已發佈 [v0.12.12](https://github.com/kirinlin/tw-writing/releases/tag/v0.12.12)。
 
 下一步：等待新需求。
 
@@ -106,3 +106,39 @@
 ---
 
 # → 提問 / A-019 (Kirin Lin)
+
++ tag 0.12.12 and release it. commit all and push
+
+## [RUN-001] 事件 — 2026-12-12 20:37:58 +0800 (A-019)
+
+- 已同步更新兩份 Plugin 設定與 CHANGELOG。發佈後另行提交開發紀錄。
+
+## [RUN-002] 事件 — 2026-12-12 20:39:07 +0800 (A-019)
+
+- 已一併推送 main 和附註標籤，並建立 GitHub Release。
+
+# → 回覆 / A-019
+
+* _2026-12-12 20:39:07 +0800_
+
+1. tag 0.12.12 and release it.
+
+   commit all and push
+
+   已發佈 [v0.12.12](https://github.com/kirinlin/tw-writing/releases/tag/v0.12.12)，GitHub 已列為最新正式版。
+
+   附註標籤指向發佈提交 `ddacdc8`。
+
+   兩份 Plugin 設定和 [CHANGELOG](../CHANGELOG.md) 均已更新為 `0.12.12`。
+
+就人工審查而言，我評估這次變更的風險為**低**。
+
+發佈提交只更新版本與變更紀錄，沿用已審核的寫作規範。
+
+## 問題（批次處理，每題均附建議預設值）
+
+- 無。
+
+---
+
+# → 提問 / A-020 (Kirin Lin)
