@@ -3,7 +3,7 @@
   "next_update_date": "2026-12-14",
   "switches": {
     "ag-dir": ".agentflow",
-    "inline-reply": "off",
+    "inline-reply": "on",
     "notebook-name": "devlog.md",
     "omit-asker": "off",
     "omit-run": "off",
